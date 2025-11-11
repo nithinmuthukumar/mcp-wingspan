@@ -1,0 +1,754 @@
+[
+  {
+    "id": 1000,
+    "bonus_card": "Anatomist",
+    "set": "core",
+    "automa": true,
+    "condition": "Birds with body parts in their names",
+    "explanatory_text": "Body parts include beak, belly, bill, breast, cap, chin, collar, crest, crown, eye, face, head, neck, rump, shoulder, tail, throat, wing",
+    "victory_points": "2 to 3 birds: 3[point]; 4+ birds: 7[point]",
+    "percentage": 22,
+    "note": "Include these terms, if you play with:<br>European expansion: back, leg, toe<br>Oceania expansion: back, ear, foot, head, mouth, wattle<br>Asia: brow, nape, vent, wattle<br><ul><li>The Azure Tit, Willow Tit, and White-Browed Tit-Warbler do not qualify for the Anatomist card: in this case, \"tit\" comes from an Old English word meaning \"small thing.\"</li></ul>",
+    "vp_average": 1.25,
+    "rulings": [
+      {
+        "text": "The only keywords that qualify a bird to count toward this bonus card are those listed thereon and those in the relevant sections of the expansion rulebooks. Substrings of bird names that coincide with names of body parts do not count toward the bonus when not referring to body parts (e.g., the <i>wing</i> in <strong applink=\"/card/56\">Burrowing Owl</strong>).",
+        "source": "https://www.facebook.com/groups/wingspanboardgame/permalink/373729773330631/?comment_id=373775476659394&reply_comment_id=373779623325646"
+      },
+      {
+        "text": "On this bonus card <i>\"name\"</i> refers only to the common name, not the scientific name.",
+        "source": "https://www.boardgamegeek.com/thread/2379284/article/34170036#34170036"
+      }
+    ]
+  },
+  {
+    "id": 1039,
+    "bonus_card": "Avian Theriogenologist",
+    "set": "asia",
+    "automa": false,
+    "condition": "Birds with completely full nests",
+    "explanatory_text": "Birds with no egg capacity do not count towards this card",
+    "victory_points": "5 to 6 birds: 4[point]; 7+ birds: 7[point]",
+    "percentage": null,
+    "note": "Count the number of birds that have the maximum possible number of eggs on them, according to their egg limit.<br>Birds with no egg capacity do not count towards this card–they do not have a full nest.",
+    "vp_average": 0.0,
+    "rulings": []
+  },
+  {
+    "id": 1001,
+    "bonus_card": "Backyard Birder",
+    "set": "core",
+    "automa": false,
+    "condition": "Birds worth less than 4 points",
+    "explanatory_text": null,
+    "victory_points": "5 to 6 birds: 3[point]; 6+ birds: 6[point]",
+    "percentage": 42,
+    "note": "Count the birds you played that have a face value of 0, 1, 2, or 3 points.",
+    "vp_average": 0.75,
+    "rulings": []
+  },
+  {
+    "id": 1002,
+    "bonus_card": "Behaviorist",
+    "set": "european",
+    "automa": false,
+    "condition": "For each column that contains birds with 3 different power colors:",
+    "explanatory_text": "Birds with no power count as white.",
+    "victory_points": "3[point] per column",
+    "percentage": null,
+    "note": null,
+    "vp_average": 0.0,
+    "rulings": []
+  },
+  {
+    "id": 1003,
+    "bonus_card": "Bird Bander",
+    "set": "european",
+    "automa": true,
+    "condition": "Birds that can live in multiple habitats",
+    "explanatory_text": null,
+    "victory_points": "4 to 5 birds: 4[point]; 6+ birds: 7[point]",
+    "percentage": 31,
+    "note": null,
+    "vp_average": 1.0,
+    "rulings": []
+  },
+  {
+    "id": 1004,
+    "bonus_card": "Bird Counter",
+    "set": "core",
+    "automa": true,
+    "condition": "Birds with a [flocking] power",
+    "explanatory_text": null,
+    "victory_points": "2[point] per bird",
+    "percentage": 15,
+    "note": "Count the birds you played that have the specific symbol shown on this bonus card. The symbol should be on the left-hand side of the bird’s brown power.",
+    "vp_average": 2.0,
+    "rulings": [
+      {
+        "text": "A bird with a [flocking] power qualifies for this bonus card regardless of the color of that power despite the specification of brown powers in this bonus card's entry in the Appendix.",
+        "source": "https://www.boardgamegeek.com/thread/2153031/article/34459426#34459426"
+      }
+    ]
+  },
+  {
+    "id": 1005,
+    "bonus_card": "Bird Feeder",
+    "set": "core",
+    "automa": true,
+    "condition": "Birds that eat [seed]",
+    "explanatory_text": null,
+    "victory_points": "5 to 7 birds: 3[point]; 8+ birds: 7[point]",
+    "percentage": 44,
+    "note": null,
+    "vp_average": 0.75,
+    "rulings": []
+  },
+  {
+    "id": 1006,
+    "bonus_card": "Breeding Manager",
+    "set": "core",
+    "automa": false,
+    "condition": "Birds that have at least 4 eggs laid on them",
+    "explanatory_text": null,
+    "victory_points": "1[point] per bird",
+    "percentage": 28,
+    "note": "Count only bird cards that have 4 egg tokens sitting on them at game end.",
+    "vp_average": 1.0,
+    "rulings": []
+  },
+  {
+    "id": 1007,
+    "bonus_card": "Cartographer",
+    "set": "core",
+    "automa": true,
+    "condition": "Birds with geography terms in their name",
+    "explanatory_text": "Terms include American, Atlantic, Baltimore, California, Canada, Carolina, Chihuahua, Eastern, Inca, Mississippi, Mountain, Northern, Prairie, Sandhill, Savannah, Western",
+    "victory_points": "2 to 3 birds: 3[point]; 4+ birds: 7[point]",
+    "percentage": 21,
+    "note": "Include these terms, if you play with:<br>European expansion: Corsican, Eurasian, European, Moor<br>Oceania expansion: Australasian, Australian, mallee, New Holland, North, Pacific, plains, sea, scrub, South<br>Asia: East, forest, Himalaya, India, jungle, marsh, Orient, Philippine, Sri Lanka, West",
+    "vp_average": 1.25,
+    "rulings": [
+      {
+        "text": "The only keywords that qualify a bird to count toward this bonus card are those listed thereon, including <i>prairie</i> (which is printed on this bonus card only in newer printings), and those in the relevant sections of the expansion rulebooks.",
+        "source": "https://www.stonemaiergames.com/games/wingspan/rules/"
+      },
+      {
+        "text": "On this bonus card <i>\"name\"</i> refers only to the common name, not the scientific name.",
+        "source": "https://www.boardgamegeek.com/thread/2379284/article/34170036#34170036"
+      }
+    ]
+  },
+  {
+    "id": 1008,
+    "bonus_card": "Citizen Scientist",
+    "set": "european",
+    "automa": true,
+    "condition": "Birds with tucked cards",
+    "explanatory_text": null,
+    "victory_points": "4 to 6 birds: 3[point]; 7+ birds: 6[point]",
+    "percentage": 21,
+    "note": null,
+    "vp_average": 0.75,
+    "rulings": [
+      {
+        "text": "In games where the Automa has drawn this bonus card, the Automa selects birds that have tucking powers; these powers are precisely those which contain the word <i>\"tuck\"</i> or <i>\"tucked\"</i>.",
+        "source": "https://www.facebook.com/groups/wingspanboardgame/permalink/507078829995724/?comment_id=507188399984767"
+      }
+    ]
+  },
+  {
+    "id": 1009,
+    "bonus_card": "Diet Specialist",
+    "set": "european",
+    "automa": true,
+    "condition": "Birds with a food cost of 3 food",
+    "explanatory_text": null,
+    "victory_points": "2 to 3 birds: 3[point]; 4+ birds: 6[point]",
+    "percentage": 29,
+    "note": null,
+    "vp_average": 1.25,
+    "rulings": []
+  },
+  {
+    "id": 1010,
+    "bonus_card": "Ecologist",
+    "set": "core",
+    "automa": false,
+    "condition": "Birds in your habitat with the fewest birds.",
+    "explanatory_text": "Ties count.",
+    "victory_points": "2[point] per bird",
+    "percentage": null,
+    "note": "Count the number of birds you played, in the habitat where you played the fewest birds. If you have two habitats tied for fewest birds, you may still score this bonus. For example, if all of your habitats have 3 birds in them, your habitat with the fewest birds has 3 birds in it.",
+    "vp_average": 0.0,
+    "rulings": []
+  },
+  {
+    "id": 1011,
+    "bonus_card": "Enclosure Builder",
+    "set": "core",
+    "automa": true,
+    "condition": "Birds with [ground] nests",
+    "explanatory_text": "Birds must have a [ground] or [star] nest symbol.",
+    "victory_points": "4 to 5 birds: 4[point]; 6+ birds: 7[point]",
+    "percentage": 31,
+    "note": "Count the number of birds you played that have the specific nest symbol shown on the card. Star nests [star] are wild. Birds with star nests count toward all four of these bonuses.",
+    "vp_average": 1.0,
+    "rulings": []
+  },
+  {
+    "id": 1040,
+    "bonus_card": "Endangered Species Protector",
+    "set": "asia",
+    "automa": false,
+    "condition": "Birds that allow you to score or draw bonus cards",
+    "explanatory_text": null,
+    "victory_points": "3[point] each",
+    "percentage": 9,
+    "note": "Count how many birds you have that have the symbol shown–birds whose power allows you to draw a new bonus card. In this deck, these birds are:<br>Indian Vulture<br>Philippine Eagle<br>White-headed Duck<br>Spoon-billed Sandpiper<br>Greater Adjutant<br>Red-crowned Crane<br>Crested Ibis<br><br>In addition, there is one bird–the Great Indian Bustard–that allows you to score a bonus card and keep it. That bird also counts for this bonus card.",
+    "vp_average": 3.0,
+    "rulings": []
+  },
+  {
+    "id": 1012,
+    "bonus_card": "Ethologist",
+    "set": "european",
+    "automa": false,
+    "condition": "In any one habitat:",
+    "explanatory_text": "Birds with no power count as white.",
+    "victory_points": "2[point] per power color",
+    "percentage": null,
+    "note": null,
+    "vp_average": 0.0,
+    "rulings": []
+  },
+  {
+    "id": 1013,
+    "bonus_card": "Falconer",
+    "set": "core",
+    "automa": true,
+    "condition": "Birds with a [predator] power",
+    "explanatory_text": null,
+    "victory_points": "2[point] per bird",
+    "percentage": 13,
+    "note": "Count the birds you played that have the specific symbol shown on this bonus card. The symbol should be on the left-hand side of the bird’s brown power.",
+    "vp_average": 2.0,
+    "rulings": [
+      {
+        "text": "A bird with a [predator] power qualifies for this bonus card regardless of the color of that power despite the specification of brown powers in this bonus card's entry in the Appendix.",
+        "source": "https://www.boardgamegeek.com/thread/2153031/article/34459426#34459426"
+      }
+    ]
+  },
+  {
+    "id": 1014,
+    "bonus_card": "Fishery Manager",
+    "set": "core",
+    "automa": true,
+    "condition": "Birds that eat [fish]",
+    "explanatory_text": null,
+    "victory_points": "2 to 3 birds: 3[point]; 4+ birds: 8[point]",
+    "percentage": 18,
+    "note": null,
+    "vp_average": 1.5,
+    "rulings": []
+  },
+  {
+    "id": 1015,
+    "bonus_card": "Food Web Expert",
+    "set": "core",
+    "automa": true,
+    "condition": "Birds that eat only [invertebrate]",
+    "explanatory_text": null,
+    "victory_points": "2[point] per bird",
+    "percentage": 9,
+    "note": null,
+    "vp_average": 2.0,
+    "rulings": []
+  },
+  {
+    "id": 1034,
+    "bonus_card": "Forest Data Analyst",
+    "set": "oceania",
+    "automa": false,
+    "condition": "Consecutive birds in [forest] with ascending or descending wingspans",
+    "explanatory_text": null,
+    "victory_points": "3 consecutive birds: 3[point]; 4 consecutive birds: 5[point]; 5 consecutive birds: 8[point]",
+    "percentage": null,
+    "note": "These bonus cards each grant points for a long enough sequence, in the corresponding habitat, of consecutive birds with wingspans in ascending or descending order. The sequence need not consist of all birds in the habitat, and it need not start or end with the first or last bird in the habitat. A sequence may include two or more birds with the same wingspan.<br><br>As mentioned earlier, the wingspans of flightless birds are wild: For purposes of these bonus cards, you can assign a flightless bird any wingspan.<br><br>For example, if the wingspans of the first 3 birds in your wetland are in ascending order, but the fourth bird in your wetland has a wingspan smaller than the third bird there, the length of your sequence is 3, in which case the Wetland Data Analyst bonus card would grant 3 points.",
+    "vp_average": 0.0,
+    "rulings": [
+      {
+        "text": "This bonus card only awards points for a single sequence of bird cards of increasing or decreasing wingspan.",
+        "source": "https://www.facebook.com/groups/wingspanboardgame/permalink/689086175128321/?comment_id=689111498459122"
+      }
+    ]
+  },
+  {
+    "id": 1041,
+    "bonus_card": "Forest Population Monitor",
+    "set": "asia",
+    "automa": false,
+    "condition": "Different nest types in [forest]",
+    "explanatory_text": "You may count each star nest as any other type or as a fifth type.",
+    "victory_points": "2 to 3 types: 3[point]; 4 types: 5[point]; 5 types: 8[point]",
+    "percentage": null,
+    "note": "For the birds that you played into the habitat specified on this card, count how many different nest types you have.<br>You may Count each star nest as any other type or as a fifth type. For example, a bowl nest, a platform nest, and three star nests can count as 5 different nests.<br>Birds with no nest do not count as having a nest type.",
+    "vp_average": 0.0,
+    "rulings": []
+  },
+  {
+    "id": 1042,
+    "bonus_card": "Forest Ranger",
+    "set": "asia",
+    "automa": false,
+    "condition": "Consecutive birds in [forest] with ascending or descending scores",
+    "explanatory_text": "Each bird's score must be higher than the next. You can go right to left or left to right.",
+    "victory_points": "3 consecutive birds: 3[point]; 4 consecutive birds: 5[point]; 5 consecutive birds: 8[point]",
+    "percentage": null,
+    "note": "Within the specified habitat, these bonus cards each grant points for a sequence of birds that is in ascending or descending order by their point value.<br><ul><li>The birds in the sequence must be in a continuous line on the board. The sequence need not consist of all birds in the habitat, and it need not start or end with the first or last bird in the habitat.</li><li>Numbers need not be consecutive, as long as they are ascending or descending.</li></ul>",
+    "vp_average": 0.0,
+    "rulings": []
+  },
+  {
+    "id": 1016,
+    "bonus_card": "Forester",
+    "set": "core",
+    "automa": true,
+    "condition": "Birds that can only live in [forest]",
+    "explanatory_text": null,
+    "victory_points": "3 to 4 birds: 4[point]; 5 birds: 5[point]",
+    "percentage": 24,
+    "note": "Count the number of birds you played that only have the habitat symbol shown on this bonus card. If a bird has the option to live in more than one type of habitat, it cannot count toward this bonus.",
+    "vp_average": 1.0,
+    "rulings": []
+  },
+  {
+    "id": 1035,
+    "bonus_card": "Grassland Data Analyst",
+    "set": "oceania",
+    "automa": false,
+    "condition": "Consecutive birds in [grassland] with ascending or descending wingspans",
+    "explanatory_text": null,
+    "victory_points": "3 consecutive birds: 3[point]; 4 consecutive birds: 5[point]; 5 consecutive birds: 8[point]",
+    "percentage": null,
+    "note": "These bonus cards each grant points for a long enough sequence, in the corresponding habitat, of consecutive birds with wingspans in ascending or descending order. The sequence need not consist of all birds in the habitat, and it need not start or end with the first or last bird in the habitat. A sequence may include two or more birds with the same wingspan.<br><br>As mentioned earlier, the wingspans of flightless birds are wild: For purposes of these bonus cards, you can assign a flightless bird any wingspan.<br><br>For example, if the wingspans of the first 3 birds in your wetland are in ascending order, but the fourth bird in your wetland has a wingspan smaller than the third bird there, the length of your sequence is 3, in which case the Wetland Data Analyst bonus card would grant 3 points.",
+    "vp_average": 0.0,
+    "rulings": [
+      {
+        "text": "This bonus card only awards points for a single sequence of bird cards of increasing or decreasing wingspan.",
+        "source": "https://www.facebook.com/groups/wingspanboardgame/permalink/689086175128321/?comment_id=689111498459122"
+      }
+    ]
+  },
+  {
+    "id": 1043,
+    "bonus_card": "Grassland Population Monitor",
+    "set": "asia",
+    "automa": false,
+    "condition": "Different nest types in [grassland]",
+    "explanatory_text": "You may count each star nest as any other type or as a fifth type.",
+    "victory_points": "2 to 3 types: 3[point]; 4 types: 5[point]; 5 types: 8[point]",
+    "percentage": null,
+    "note": "For the birds that you played into the habitat specified on this card, count how many different nest types you have.<br>You may Count each star nest as any other type or as a fifth type. For example, a bowl nest, a platform nest, and three star nests can count as 5 different nests.<br>Birds with no nest do not count as having a nest type.",
+    "vp_average": 0.0,
+    "rulings": []
+  },
+  {
+    "id": 1044,
+    "bonus_card": "Grassland Ranger",
+    "set": "asia",
+    "automa": false,
+    "condition": "Consecutive birds in [grassland] with ascending or descending scores",
+    "explanatory_text": "Each bird's score must be higher than the next. You can go right to left or left to right.",
+    "victory_points": "3 consecutive birds: 3[point]; 4 consecutive birds: 5[point]; 5 consecutive birds: 8[point]",
+    "percentage": null,
+    "note": "Within the specified habitat, these bonus cards each grant points for a sequence of birds that is in ascending or descending order by their point value.<br><ul><li>The birds in the sequence must be in a continuous line on the board. The sequence need not consist of all birds in the habitat, and it need not start or end with the first or last bird in the habitat.</li><li>Numbers need not be consecutive, as long as they are ascending or descending.</li></ul>",
+    "vp_average": 0.0,
+    "rulings": []
+  },
+  {
+    "id": 1017,
+    "bonus_card": "Historian",
+    "set": "core",
+    "automa": true,
+    "condition": "Birds named after a person",
+    "explanatory_text": "Any bird with an 's in its name.",
+    "victory_points": "2[point] per bird",
+    "percentage": 11,
+    "note": null,
+    "vp_average": 2.0,
+    "rulings": []
+  },
+  {
+    "id": 1018,
+    "bonus_card": "Large Bird Specialist",
+    "set": "core",
+    "automa": true,
+    "condition": "Birds with wingspans over 65 cm",
+    "explanatory_text": null,
+    "victory_points": "4 to 5 birds: 3[point]; 6+ birds: 6[point]",
+    "percentage": 35,
+    "note": "Count the birds you played that have wingspans over 65cm. Wingspans of exactly 65cm do not count toward this bonus.",
+    "vp_average": 0.75,
+    "rulings": []
+  },
+  {
+    "id": 1036,
+    "bonus_card": "Mechanical Engineer",
+    "set": "oceania",
+    "automa": true,
+    "condition": "Sets of the 4 nest types",
+    "explanatory_text": "Each star nest can be treated as any 1 nest type. No card can be part of more than one set.",
+    "victory_points": "1 set = [bowl] [cavity] [ground] [platform]; one set: 3[point]; two sets: 8[point]",
+    "percentage": null,
+    "note": "This card is looking for sets of the four nest types among all of your birds. The order and location of the nests do not matter; it only matters that each set includes all four nest types.<br>Each star nest can be substituted for one nest of any type in one set. For example:<ul><li>a cavity nest, a platform nest, and two stars would be a complete set.</li><li>two cavity nests, two platform nests, a bowl nest, a ground nest, and two stars would be two complete sets.</li><li>two bowl nests, two cavity nests, two platform nests, and one star nest count as one set, not two, because the star nest can only be a member of one set.</li></ul>",
+    "vp_average": 0.0,
+    "rulings": []
+  },
+  {
+    "id": 1019,
+    "bonus_card": "Nest Box Builder",
+    "set": "core",
+    "automa": true,
+    "condition": "Birds with [cavity] nests",
+    "explanatory_text": "Birds must have a [cavity] or [star] nest symbol.",
+    "victory_points": "4 to 5 birds: 4[point]; 6+ birds: 7[point]",
+    "percentage": 31,
+    "note": "Count the number of birds you played that have the specific nest symbol shown on the card. Star nests [star] are wild. Birds with star nests count toward all four of these bonuses.",
+    "vp_average": 1.0,
+    "rulings": []
+  },
+  {
+    "id": 1020,
+    "bonus_card": "Omnivore Specialist",
+    "set": "core",
+    "automa": true,
+    "condition": "Birds that eat [wild]",
+    "explanatory_text": "Any bird that specifically has a [wild] symbol as part of its food cost.",
+    "victory_points": "2[point] per bird",
+    "percentage": 16,
+    "note": null,
+    "vp_average": 2.0,
+    "rulings": [
+      {
+        "text": "The percentage on this bonus card should be 16\\%. (This misprint was corrected in print by February 2020.)",
+        "source": "https://www.stonemaiergames.com/games/wingspan/rules/"
+      }
+    ]
+  },
+  {
+    "id": 1021,
+    "bonus_card": "Oologist",
+    "set": "core",
+    "automa": false,
+    "condition": "Birds that have at least 1 egg laid on them",
+    "explanatory_text": null,
+    "victory_points": "7 to 8 birds: 3[point]; 9+ birds: 6[point]",
+    "percentage": null,
+    "note": "Count only bird cards that have at least 1 egg token sitting on them at game end.",
+    "vp_average": 0.0,
+    "rulings": []
+  },
+  {
+    "id": 1022,
+    "bonus_card": "Passerine Specialist",
+    "set": "core",
+    "automa": true,
+    "condition": "Birds with wingspans 30 cm or less",
+    "explanatory_text": null,
+    "victory_points": "4 to 5 birds: 3[point]; 6+ birds: 6[point]",
+    "percentage": 35,
+    "note": "Count the birds you played that have wingspans 30cm or less. Wingspans of exactly 30cm count toward this bonus.",
+    "vp_average": 0.75,
+    "rulings": []
+  },
+  {
+    "id": 1045,
+    "bonus_card": "Pellet Dissector",
+    "set": "asia",
+    "automa": false,
+    "condition": "[fish] and [rodent] tokens cached on birds",
+    "explanatory_text": null,
+    "victory_points": "2 to 3 cached: 3[point]; 4+ cached: 6[point]",
+    "percentage": 13,
+    "note": "Count how many fish and rodent tokens you have cached on your bird cards.",
+    "vp_average": 0.0,
+    "rulings": []
+  },
+  {
+    "id": 1023,
+    "bonus_card": "Photographer",
+    "set": "core",
+    "automa": true,
+    "condition": "Birds with colors in their names",
+    "explanatory_text": "Colors include ash, black, blue, bronze, brown, cerulean, chestnut, ferruginous, gold, gray, green, indigo, lazuli, purple, red, rose, roseate, ruby, ruddy, rufous, snowy, violet, white, yellow",
+    "victory_points": "4 to 5 birds: 3[point]; 6+ birds: 7[point]",
+    "percentage": 34,
+    "note": "Include these terms, if you play with:<br>European expansion: coal, grey<br>Oceania expansion: crimson, orange, pink, rufous, silver, sulphur, tawny<br>Asia: azure, emerald, fire, olive, plumbeous, teal, verditer, violet<br><br>The European Expansion rulebook erroneously includes honey as a term for the Photographer bonus.\ncard. Honey does not count as a color word.<br><br><ul><li>Coppersmith Barbet dose not qualify for the Photographer card.</li></ul>",
+    "vp_average": 0.75,
+    "rulings": [
+      {
+        "text": "The 3-point bonus applies when there are 4--5 qualifying birds on your player mat, not 2--3. (This misprint was corrected in the third printing, and a corrected card is available in the update pack.)",
+        "source": "https://www.stonemaiergames.com/games/wingspan/rules/"
+      },
+      {
+        "text": "The only keywords that qualify a bird to count toward this bonus card are those listed thereon, those in the relevant sections of the expansion rulebooks (excluding <i>honey</i> in the <i>European Expansion</i> rulebook---see <strong>Honey</strong>), and <i>violet</i>. (<i>Violet</i> currently occurs only on the <strong applink=\"/card/239\">Violet-Green Swallow</strong>, which already contains another keyword for this bonus card.) Substrings of bird names that coincide with color names do not count toward this bonus when not referring to colors (e.g., the <i>red</i> in <strong applink=\"/card/24\">Barred Owl</strong>), but see <strong applink=\"/card/174\">Northern Bobwhite</strong>.",
+        "source": "https://www.facebook.com/groups/wingspanboardgame/permalink/373729773330631/?comment_id=373775476659394&reply_comment_id=373779623325646"
+      },
+      {
+        "text": "On this bonus card <i>\"name\"</i> refers only to the common name, not the scientific name.",
+        "source": "https://www.boardgamegeek.com/thread/2379284/article/34170036#34170036"
+      }
+    ]
+  },
+  {
+    "id": 1024,
+    "bonus_card": "Platform Builder",
+    "set": "core",
+    "automa": true,
+    "condition": "Birds with [platform] nests",
+    "explanatory_text": "Birds must have a [platform] or [star] nest symbol.",
+    "victory_points": "4 to 5 birds: 4[point]; 6+ birds: 7[point]",
+    "percentage": 31,
+    "note": "Count the number of birds you played that have the specific nest symbol shown on the card. Star nests [star] are wild. Birds with star nests count toward all four of these bonuses.",
+    "vp_average": 1.0,
+    "rulings": []
+  },
+  {
+    "id": 1025,
+    "bonus_card": "Prairie Manager",
+    "set": "core",
+    "automa": true,
+    "condition": "Birds that can only live in [grassland]",
+    "explanatory_text": null,
+    "victory_points": "2 to 3 birds: 3[point]; 4+ birds: 8[point]",
+    "percentage": 19,
+    "note": "Count the number of birds you played that only have the habitat symbol shown on this bonus card. If a bird has the option to live in more than one type of habitat, it cannot count toward this bonus.",
+    "vp_average": 1.25,
+    "rulings": []
+  },
+  {
+    "id": 1026,
+    "bonus_card": "Rodentologist",
+    "set": "core",
+    "automa": true,
+    "condition": "Birds that eat [rodent]",
+    "explanatory_text": null,
+    "victory_points": "2[point] per bird",
+    "percentage": 15,
+    "note": null,
+    "vp_average": 2.0,
+    "rulings": [
+      {
+        "text": "This bonus card's condition is <i>\"Birds that eat [rodent]\"</i>, not <i>\"Birds that only eat [rodent]\"</i>, and its clarification text is, <i>\"Any bird with a [rodent] symbol. The bird may also eat other kinds of food.\" (These misprints were corrected in the third printing, and a corrected card is available in the update pack.)",
+        "source": "Card update pack."
+      }
+    ]
+  },
+  {
+    "id": 1037,
+    "bonus_card": "Site Selection Expert",
+    "set": "oceania",
+    "automa": false,
+    "condition": "Columns with a matching pair or trio of nests",
+    "explanatory_text": "Different columns may (but need not) score using different nest types. Star nests are wild, but each counts only once.",
+    "victory_points": "2 of the same nest in a column: 1[point]; 3 of the same nest in a column: 3[point]",
+    "percentage": null,
+    "note": "This bonus card grants points for each column that contains more than one nest of some type. A column is worth 0, 1, or 3 points, according to whether it has 0, 2, or 3 matching nests in that column, respectively. Different columns may (but need not) score using different nest types.<br><br>Star nests are wild. A single star nest counts only once; it cannot be used to match 2 different kinds of nests in the same column.",
+    "vp_average": 0.0,
+    "rulings": [
+      {
+        "text": "When scoring this bonus card, birds played sideways can count toward a nest type in both of the columns in which they were played. A [star] nest on a sideways bird can count as different nest types in the two columns in which it was played. ",
+        "source": "https://www.boardgamegeek.com/thread/2519302/article/36010930#36010930"
+      }
+    ]
+  },
+  {
+    "id": 1046,
+    "bonus_card": "Small Clutch Specialist",
+    "set": "asia",
+    "automa": false,
+    "condition": "Birds with an egg limit of 2 or less",
+    "explanatory_text": "You may include birds with no egg capacity.",
+    "victory_points": "5 to 7 birds: 3[point]; 8+ birds: 7[point]",
+    "percentage": 44,
+    "note": "Look at the egg limit printed on each bird card, and count the number of birds whose egg limit is 2 or less. You may include birds that do not have an egg limit–their egg limit is zero (less than 2).<br>For this card, it does not matter whether the birds have eggs on them.",
+    "vp_average": 0.0,
+    "rulings": []
+  },
+  {
+    "id": 1027,
+    "bonus_card": "Visionary Leader",
+    "set": "core",
+    "automa": false,
+    "condition": "Bird cards in hand at end of game",
+    "explanatory_text": null,
+    "victory_points": "5 to 7 birds: 4[point]; 8+ birds: 7[point]",
+    "percentage": null,
+    "note": "Count the bird cards still in your hand at the end of the game.",
+    "vp_average": 0.0,
+    "rulings": []
+  },
+  {
+    "id": 1028,
+    "bonus_card": "Viticulturalist",
+    "set": "core",
+    "automa": true,
+    "condition": "Birds that eat [fruit]",
+    "explanatory_text": null,
+    "victory_points": "2 to 3 birds: 3[point]; 4+ birds: 7[point]",
+    "percentage": 22,
+    "note": null,
+    "vp_average": 1.5,
+    "rulings": []
+  },
+  {
+    "id": 1038,
+    "bonus_card": "Wetland Data Analyst",
+    "set": "oceania",
+    "automa": false,
+    "condition": "Consecutive birds in [wetland] with ascending or descending wingspans",
+    "explanatory_text": null,
+    "victory_points": "3 consecutive birds: 3[point]; 4 consecutive birds: 5[point]; 5 consecutive birds: 8[point]",
+    "percentage": null,
+    "note": "These bonus cards each grant points for a long enough sequence, in the corresponding habitat, of consecutive birds with wingspans in ascending or descending order. The sequence need not consist of all birds in the habitat, and it need not start or end with the first or last bird in the habitat. A sequence may include two or more birds with the same wingspan.<br><br>As mentioned earlier, the wingspans of flightless birds are wild: For purposes of these bonus cards, you can assign a flightless bird any wingspan.<br><br>For example, if the wingspans of the first 3 birds in your wetland are in ascending order, but the fourth bird in your wetland has a wingspan smaller than the third bird there, the length of your sequence is 3, in which case the Wetland Data Analyst bonus card would grant 3 points.",
+    "vp_average": 0.0,
+    "rulings": [
+      {
+        "text": "This bonus card only awards points for a single sequence of bird cards of increasing or decreasing wingspan.",
+        "source": "https://www.facebook.com/groups/wingspanboardgame/permalink/689086175128321/?comment_id=689111498459122"
+      }
+    ]
+  },
+  {
+    "id": 1047,
+    "bonus_card": "Wetland Population Monitor",
+    "set": "asia",
+    "automa": false,
+    "condition": "Different nest types in [wetland]",
+    "explanatory_text": "You may count each star nest as any other type or as a fifth type.",
+    "victory_points": "2 to 3 types: 3[point]; 4 types: 5[point]; 5 types: 8[point]",
+    "percentage": null,
+    "note": "For the birds that you played into the habitat specified on this card, count how many different nest types you have.<br>You may Count each star nest as any other type or as a fifth type. For example, a bowl nest, a platform nest, and three star nests can count as 5 different nests.<br>Birds with no nest do not count as having a nest type.",
+    "vp_average": 0.0,
+    "rulings": []
+  },
+  {
+    "id": 1048,
+    "bonus_card": "Wetland Ranger",
+    "set": "asia",
+    "automa": false,
+    "condition": "Consecutive birds in [wetland] with ascending or descending scores",
+    "explanatory_text": "Each bird's score must be higher than the next. You can go right to left or left to right.",
+    "victory_points": "3 consecutive birds: 3[point]; 4 consecutive birds: 5[point]; 5 consecutive birds: 8[point]",
+    "percentage": null,
+    "note": "Within the specified habitat, these bonus cards each grant points for a sequence of birds that is in ascending or descending order by their point value.<br><ul><li>The birds in the sequence must be in a continuous line on the board. The sequence need not consist of all birds in the habitat, and it need not start or end with the first or last bird in the habitat.</li><li>Numbers need not be consecutive, as long as they are ascending or descending.</li></ul>",
+    "vp_average": 0.0,
+    "rulings": []
+  },
+  {
+    "id": 1029,
+    "bonus_card": "Wetland Scientist",
+    "set": "core",
+    "automa": true,
+    "condition": "Birds that can only live in [wetland]",
+    "explanatory_text": null,
+    "victory_points": "3 to 4 birds: 3[point]; 5 birds: 7[point]",
+    "percentage": 26,
+    "note": "Count the number of birds you played that only have the habitat symbol shown on this bonus card. If a bird has the option to live in more than one type of habitat, it cannot count toward this bonus.",
+    "vp_average": 1.0,
+    "rulings": []
+  },
+  {
+    "id": 1030,
+    "bonus_card": "Wildlife Gardener",
+    "set": "core",
+    "automa": true,
+    "condition": "Birds with [bowl] nests",
+    "explanatory_text": "Birds must have a [bowl] or [star] nest symbol.",
+    "victory_points": "4 to 5 birds: 4[point]; 6+ birds: 7[point]",
+    "percentage": 31,
+    "note": "Count the number of birds you played that have the specific nest symbol shown on the card. Star nests [star] are wild. Birds with star nests count toward all four of these bonuses.",
+    "vp_average": 1.0,
+    "rulings": []
+  },
+  {
+    "id": 1049,
+    "bonus_card": "Winter Feeder",
+    "set": "asia",
+    "automa": false,
+    "condition": "Food remaining in your supply at game end",
+    "explanatory_text": null,
+    "victory_points": "4 to 6 food: 4[point]; 7+ food: 7[point]",
+    "percentage": null,
+    "note": "Count how many unspent food tokens you have at the end of the game. Food cached on birds does not count as part of your supply.",
+    "vp_average": 0.0,
+    "rulings": []
+  },
+  {
+    "id": 1031,
+    "bonus_card": "[Fan Made] Caprimulgiform Specialist",
+    "set": "core",
+    "automa": true,
+    "condition": "Birds of the orders Caprimulgiformes and Apodiformes",
+    "explanatory_text": "Species include chuck-will's-widow, frogmouths, hummingbirds, nighthawks, nightjars, oilbird, owlet-nightjars, pauraque, poorwills, potoos, spinetails, swifts, swiftlets, treeswifts, whip-poor-wills",
+    "victory_points": "3[point] per bird",
+    "percentage": null,
+    "note": "This card is part of Frogmouth Fan Pack made by <strong applink=\"https://boardgamegeek.com/user/TawnyFrogmouth\">TawnyFrogmouth</strong>.",
+    "vp_average": 3.0,
+    "rulings": []
+  },
+  {
+    "id": 1032,
+    "bonus_card": "[automa] Autwitcher",
+    "set": "european",
+    "automa": true,
+    "condition": "Birds that are worth 3 or 4 points",
+    "explanatory_text": null,
+    "victory_points": "The automa keeps up to 2 of them (higher value first).",
+    "percentage": 44,
+    "note": null,
+    "vp_average": 0.0,
+    "rulings": []
+  },
+  {
+    "id": 1050,
+    "bonus_card": "[automa] Avid Asian Avian Admirer",
+    "set": "asia",
+    "automa": true,
+    "condition": "<table><th>Difficulty</th><th>Birds that are worth</th><tr><td>Eaglet</td><td><b>2</b> or <b>3</b> points</td></tr><tr><td>Eagle</td><td><b>3</b> or <b>4</b> points</td></tr><tr><td>Eagle-eyed Eagle</td><td><b>4</b> or <b>5</b> points</td></tr></table>",
+    "explanatory_text": null,
+    "victory_points": "The Automa keeps up to 2 of them (lower value first)",
+    "percentage": null,
+    "note": null,
+    "vp_average": 0.0,
+    "rulings": []
+  },
+  {
+    "id": 1033,
+    "bonus_card": "[automa] RASPB Life Fellow",
+    "set": "european",
+    "automa": true,
+    "condition": "Birds that are worth 5, 6, or 7 points",
+    "explanatory_text": null,
+    "victory_points": "The automa keeps the highest valued one.",
+    "percentage": 28,
+    "note": null,
+    "vp_average": 0.0,
+    "rulings": []
+  },
+  {
+    "id": 1051,
+    "bonus_card": "[automa] Rare Species Lister",
+    "set": "asia",
+    "automa": true,
+    "condition": "<table><th>Difficulty</th><th>Birds that are worth</th><tr><td>Eaglet</td><td><b>4</b>, <b>5</b>, or <b>6</b> points</td></tr><tr><td>Eagle</td><td><b>5</b>, <b>6</b>, or <b>7</b> points</td></tr><tr><td>Eagle-eyed Eagle</td><td><b>6</b>, <b>7</b>, or <b>8</b> points</td></tr></table>",
+    "explanatory_text": null,
+    "victory_points": "The Automa keeps the lowest valued one.",
+    "percentage": null,
+    "note": null,
+    "vp_average": 0.0,
+    "rulings": []
+  }
+]

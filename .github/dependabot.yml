@@ -1,0 +1,7 @@
+version: 2
+updates:
+  - package-ecosystem: "cargo"  # 🦀 tells Dependabot to manage Rust crates
+    directory: "/"               # path where Cargo.toml is located (root)
+    schedule:
+      interval: "weekly"         # runs every week
+    open-pull-requests-limit: 10 # keeps up to 10 PRs open at once

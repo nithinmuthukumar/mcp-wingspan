@@ -1,0 +1,462 @@
+[
+  {
+    "goal": "[bird] in [forest]",
+    "set": "core",
+    "score_1": "0",
+    "score_2": "1",
+    "score_3": "2",
+    "score_4": "3",
+    "reverse": "[egg] in forest",
+    "id": 2000
+  },
+  {
+    "goal": "[bird] in [grassland]",
+    "set": "core",
+    "score_1": "0",
+    "score_2": "1",
+    "score_3": "2",
+    "score_4": "3",
+    "reverse": "[egg] in grassland",
+    "id": 2001
+  },
+  {
+    "goal": "[bird] in [wetland]",
+    "set": "core",
+    "score_1": "0",
+    "score_2": "1",
+    "score_3": "2",
+    "score_4": "3",
+    "reverse": "[egg] in wetland",
+    "id": 2002
+  },
+  {
+    "goal": "[bird] in one row",
+    "set": "european",
+    "score_1": "1",
+    "score_2": "1",
+    "score_3": "2",
+    "score_4": "3",
+    "reverse": "filled columns",
+    "id": 2003
+  },
+  {
+    "goal": "[bird] with no [egg]",
+    "set": "european",
+    "score_1": "1",
+    "score_2": "3",
+    "score_3": "5",
+    "score_4": "6",
+    "reverse": "[bird] worth >4 [feather]",
+    "id": 2004
+  },
+  {
+    "goal": "[bird] worth >4 [feather]",
+    "set": "european",
+    "score_1": "-1",
+    "score_2": "0",
+    "score_3": "1",
+    "score_4": "2",
+    "reverse": "[bird] with no [egg]",
+    "id": 2005
+  },
+  {
+    "goal": "[bird_with_tucked_card] birds with tucked cards",
+    "set": "european",
+    "score_1": "-1",
+    "score_2": "-1",
+    "score_3": "1",
+    "score_4": "2",
+    "reverse": "food cost of played [bird]",
+    "id": 2006
+  },
+  {
+    "goal": "[bowl] [bird] with [egg]",
+    "set": "core",
+    "score_1": "0",
+    "score_2": "1",
+    "score_3": "2",
+    "score_4": "3",
+    "reverse": "[egg] in [bowl]",
+    "id": 2007
+  },
+  {
+    "goal": "[card] in hand",
+    "set": "european",
+    "score_1": "2",
+    "score_2": "2",
+    "score_3": "3",
+    "score_4": "3",
+    "reverse": "[wild] in personal supply",
+    "id": 2008
+  },
+  {
+    "goal": "[cavity] [bird] with [egg]",
+    "set": "core",
+    "score_1": "0",
+    "score_2": "1",
+    "score_3": "2",
+    "score_4": "3",
+    "reverse": "[egg] in [cavity]",
+    "id": 2009
+  },
+  {
+    "goal": "[egg] in [bowl]",
+    "set": "core",
+    "score_1": "1",
+    "score_2": "3",
+    "score_3": "5",
+    "score_4": "7",
+    "reverse": "[bowl] [bird] with [egg]",
+    "id": 2010
+  },
+  {
+    "goal": "[egg] in [cavity]",
+    "set": "core",
+    "score_1": "1",
+    "score_2": "3",
+    "score_3": "5",
+    "score_4": "7",
+    "reverse": "[cavity] [bird] with [egg]",
+    "id": 2011
+  },
+  {
+    "goal": "[egg] in [forest]",
+    "set": "core",
+    "score_1": "1",
+    "score_2": "3",
+    "score_3": "5",
+    "score_4": "7",
+    "reverse": "[bird] in forest",
+    "id": 2012
+  },
+  {
+    "goal": "[egg] in [grassland]",
+    "set": "core",
+    "score_1": "1",
+    "score_2": "3",
+    "score_3": "5",
+    "score_4": "7",
+    "reverse": "[bird] in grassland",
+    "id": 2013
+  },
+  {
+    "goal": "[egg] in [ground]",
+    "set": "core",
+    "score_1": "1",
+    "score_2": "3",
+    "score_3": "5",
+    "score_4": "7",
+    "reverse": "[ground] [bird] with [egg]",
+    "id": 2014
+  },
+  {
+    "goal": "[egg] in [platform]",
+    "set": "core",
+    "score_1": "1",
+    "score_2": "3",
+    "score_3": "5",
+    "score_4": "7",
+    "reverse": "[goal] [bird] with [platform]",
+    "id": 2015
+  },
+  {
+    "goal": "[egg] in [wetland]",
+    "set": "core",
+    "score_1": "1",
+    "score_2": "3",
+    "score_3": "5",
+    "score_4": "7",
+    "reverse": "[bird] in wetland",
+    "id": 2016
+  },
+  {
+    "goal": "[ground] [bird] with [egg]",
+    "set": "core",
+    "score_1": "0",
+    "score_2": "1",
+    "score_3": "2",
+    "score_4": "3",
+    "reverse": "[egg] in [ground]",
+    "id": 2017
+  },
+  {
+    "goal": "[platform] [bird] with [egg]",
+    "set": "core",
+    "score_1": "0",
+    "score_2": "1",
+    "score_3": "2",
+    "score_4": "3",
+    "reverse": "[egg] in [platform]",
+    "id": 2018
+  },
+  {
+    "goal": "[wild] in personal supply",
+    "set": "european",
+    "score_1": "2",
+    "score_2": "1",
+    "score_3": "3",
+    "score_4": "3",
+    "reverse": "[card] in hand",
+    "id": 2019
+  },
+  {
+    "goal": "brown powers",
+    "set": "european",
+    "score_1": "0",
+    "score_2": "2",
+    "score_3": "4",
+    "score_4": "5",
+    "reverse": "white & no powers",
+    "id": 2020
+  },
+  {
+    "goal": "filled columns",
+    "set": "european",
+    "score_1": "-1",
+    "score_2": "-1",
+    "score_3": "0",
+    "score_4": "1",
+    "reverse": "[bird] in one row",
+    "id": 2021
+  },
+  {
+    "goal": "food cost of played [bird]",
+    "set": "european",
+    "score_1": "3",
+    "score_2": "8",
+    "score_3": "14",
+    "score_4": "20",
+    "reverse": "[bird_with_tucked_card] birds with tucked cards",
+    "id": 2022
+  },
+  {
+    "goal": "sets of [egg][egg][egg] in [wetland][grassland][forest]",
+    "set": "core",
+    "score_1": "-1",
+    "score_2": "0",
+    "score_3": "1",
+    "score_4": "2",
+    "reverse": "total [bird]",
+    "id": 2023
+  },
+  {
+    "goal": "total [bird]",
+    "set": "core",
+    "score_1": "2",
+    "score_2": "5",
+    "score_3": "8",
+    "score_4": "11",
+    "reverse": "sets of [egg][egg][egg] in [wetland][grassland][forest]",
+    "id": 2024
+  },
+  {
+    "goal": "white & no powers",
+    "set": "european",
+    "score_1": "-1",
+    "score_2": "0",
+    "score_3": "1",
+    "score_4": "1",
+    "reverse": "brown powers",
+    "id": 2025
+  },
+  {
+    "goal": "[action_cube_gray] cubes on \"play a bird\"",
+    "set": "oceania",
+    "score_1": "1",
+    "score_2": "1",
+    "score_3": "1",
+    "score_4": "0",
+    "reverse": "[bird] worth ≤3 [feather]",
+    "id": 2026
+  },
+  {
+    "goal": "[beak_pointing_left] beak pointing left",
+    "set": "oceania",
+    "score_1": "0",
+    "score_2": "2",
+    "score_3": "2",
+    "score_4": "3",
+    "reverse": "[beak_pointing_right] beak pointing right",
+    "id": 2027
+  },
+  {
+    "goal": "[beak_pointing_right] beak pointing right",
+    "set": "oceania",
+    "score_1": "0",
+    "score_2": "2",
+    "score_3": "2",
+    "score_4": "3",
+    "reverse": "[beak_pointing_left] beak pointing left",
+    "id": 2028
+  },
+  {
+    "goal": "[bird] worth ≤3 [feather]",
+    "set": "oceania",
+    "score_1": "0",
+    "score_2": "2",
+    "score_3": "2",
+    "score_4": "3",
+    "reverse": "[action_cube_gray] cubes on \"play a bird\"",
+    "id": 2029
+  },
+  {
+    "goal": "[fruit] + [seed] in food cost of your birds",
+    "set": "oceania",
+    "score_1": "1",
+    "score_2": "2",
+    "score_3": "4",
+    "score_4": "6",
+    "reverse": "[invertebrate] in food cost of your birds",
+    "id": 2030
+  },
+  {
+    "goal": "[invertebrate] in food cost of your birds",
+    "set": "oceania",
+    "score_1": "1",
+    "score_2": "3",
+    "score_3": "5",
+    "score_4": "5",
+    "reverse": "[fruit] + [seed] in food cost of your birds",
+    "id": 2031
+  },
+  {
+    "goal": "[rodent] + [fish] in food cost of your birds",
+    "set": "oceania",
+    "score_1": "0",
+    "score_2": "1",
+    "score_3": "2",
+    "score_4": "3",
+    "reverse": "no goal",
+    "id": 2032
+  },
+  {
+    "goal": "no goal",
+    "set": "oceania",
+    "score_1": "[nectar]",
+    "score_2": "[nectar]",
+    "score_3": "[nectar]",
+    "score_4": "[nectar]",
+    "reverse": "[rodent] + [fish] in food cost of your birds",
+    "id": 2033
+  },
+  {
+    "goal": "[duet_token] in [forest]",
+    "set": "asia",
+    "score_1": "None",
+    "score_2": "None",
+    "score_3": "None",
+    "score_4": "None",
+    "reverse": "[duet_token] on pairs of matching symbols",
+    "id": 2034
+  },
+  {
+    "goal": "[duet_token] in [grassland]",
+    "set": "asia",
+    "score_1": "None",
+    "score_2": "None",
+    "score_3": "None",
+    "score_4": "None",
+    "reverse": "total [duet_token] on map",
+    "id": 2035
+  },
+  {
+    "goal": "[duet_token] in [wetland]",
+    "set": "asia",
+    "score_1": "None",
+    "score_2": "None",
+    "score_3": "None",
+    "score_4": "None",
+    "reverse": "fewest [duet_token] on bonus spaces",
+    "id": 2036
+  },
+  {
+    "goal": "[duet_token] in any one horizontal row",
+    "set": "asia",
+    "score_1": "None",
+    "score_2": "None",
+    "score_3": "None",
+    "score_4": "None",
+    "reverse": "horizontal rows with at least 1 of your [duet_token]",
+    "id": 2037
+  },
+  {
+    "goal": "[duet_token] not on edge of map",
+    "set": "asia",
+    "score_1": "None",
+    "score_2": "None",
+    "score_3": "None",
+    "score_4": "None",
+    "reverse": "[duet_token] on edge of map",
+    "id": 2038
+  },
+  {
+    "goal": "[duet_token] on [bowl] [cavity] [ground] [platform]",
+    "set": "asia",
+    "score_1": "None",
+    "score_2": "None",
+    "score_3": "None",
+    "score_4": "None",
+    "reverse": "[duet_token] on [fish] [fruit] [rodent] [seed] [invertebrate]",
+    "id": 2039
+  },
+  {
+    "goal": "[duet_token] on [fish] [fruit] [rodent] [seed] [invertebrate]",
+    "set": "asia",
+    "score_1": "None",
+    "score_2": "None",
+    "score_3": "None",
+    "score_4": "None",
+    "reverse": "[duet_token] on [bowl] [cavity] [ground] [platform]",
+    "id": 2040
+  },
+  {
+    "goal": "[duet_token] on edge of map",
+    "set": "asia",
+    "score_1": "None",
+    "score_2": "None",
+    "score_3": "None",
+    "score_4": "None",
+    "reverse": "[duet_token] not on edge of map",
+    "id": 2041
+  },
+  {
+    "goal": "[duet_token] on pairs of matching symbols",
+    "set": "asia",
+    "score_1": "None",
+    "score_2": "None",
+    "score_3": "None",
+    "score_4": "None",
+    "reverse": "[duet_token] in [forest]",
+    "id": 2042
+  },
+  {
+    "goal": "fewest [duet_token] on bonus spaces",
+    "set": "asia",
+    "score_1": "None",
+    "score_2": "None",
+    "score_3": "None",
+    "score_4": "None",
+    "reverse": "[duet_token] in [wetland]",
+    "id": 2043
+  },
+  {
+    "goal": "horizontal rows with at least 1 of your [duet_token]",
+    "set": "asia",
+    "score_1": "None",
+    "score_2": "None",
+    "score_3": "None",
+    "score_4": "None",
+    "reverse": "[duet_token] in any one horizontal row",
+    "id": 2044
+  },
+  {
+    "goal": "total [duet_token] on map",
+    "set": "asia",
+    "score_1": "None",
+    "score_2": "None",
+    "score_3": "None",
+    "score_4": "None",
+    "reverse": "[duet_token] in [grassland]",
+    "id": 2045
+  }
+]
