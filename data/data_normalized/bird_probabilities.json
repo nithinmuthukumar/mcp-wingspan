@@ -1,0 +1,525 @@
+{
+  "metadata": {
+    "description": "Wingspan predator bird probability calculations and power effectiveness",
+    "version": "1.0",
+    "last_updated": "2025",
+    "note": "Probabilities calculated for various predator bird powers and their expected outcomes"
+  },
+  "birds": {
+    "acadian_flycatcher": {
+      "common_name": "Acadian Flycatcher",
+      "probability_formula": "P(food cost includes [invertebrate]) = 0.635",
+      "probability_table": {
+        "description": "Probability of bird having [invertebrate] in food cost",
+        "outcomes": [
+          {
+            "has_invertebrate": true,
+            "probability": 0.635
+          },
+          {
+            "has_invertebrate": false,
+            "probability": 0.365
+          }
+        ]
+      }
+    },
+    "american_kestrel": {
+      "common_name": "American Kestrel",
+      "expected_value": "E([rodent]) = 0.481",
+      "probability_table": {
+        "description": "Number of dice not in birdfeeder",
+        "outcomes": [
+          {
+            "dice": 0,
+            "probability": 0
+          },
+          {
+            "dice": 1,
+            "probability": 0.167
+          },
+          {
+            "dice": 2,
+            "probability": 0.306
+          },
+          {
+            "dice": 3,
+            "probability": 0.421
+          },
+          {
+            "dice": 4,
+            "probability": 0.518
+          },
+          {
+            "dice": 5,
+            "probability": 0.598
+          }
+        ]
+      }
+    },
+    "anhinga": {
+      "common_name": "Anhinga",
+      "expected_value": "E([fish]) = 0.481",
+      "probability_table": {
+        "description": "Number of dice not in birdfeeder",
+        "outcomes": [
+          {
+            "dice": 0,
+            "probability": 0
+          },
+          {
+            "dice": 1,
+            "probability": 0.167
+          },
+          {
+            "dice": 2,
+            "probability": 0.306
+          },
+          {
+            "dice": 3,
+            "probability": 0.421
+          },
+          {
+            "dice": 4,
+            "probability": 0.518
+          },
+          {
+            "dice": 5,
+            "probability": 0.598
+          }
+        ]
+      }
+    },
+    "australian_shelduck": {
+      "common_name": "Australian Shelduck",
+      "probability_formula": "P(nest type is [cavity] or [star]) = 0.706",
+      "probability_table": {
+        "description": "Number of cards in bird tray when power is activated",
+        "outcomes": [
+          {
+            "cards": 0,
+            "probability": 0.706
+          },
+          {
+            "cards": 1,
+            "probability": 0.805
+          },
+          {
+            "cards": 2,
+            "probability": 0.871
+          },
+          {
+            "cards": 3,
+            "probability": 0.914
+          }
+        ]
+      }
+    },
+    "barn_owl": {
+      "common_name": "Barn Owl",
+      "expected_value": "E([rodent]) = 0.481",
+      "note": "See American Kestrel for probability table"
+    },
+    "barred_owl": {
+      "common_name": "Barred Owl",
+      "probability_formula": "P(wingspan < 75cm) = 0.706"
+    },
+    "black_drongo": {
+      "common_name": "Black Drongo",
+      "expected_value": "E([grassland]) = 0.481",
+      "probability_table": {
+        "description": "Number of cards discarded",
+        "outcomes": [
+          {
+            "cards": 0,
+            "probability": 0
+          },
+          {
+            "cards": 1,
+            "probability": 0.481
+          },
+          {
+            "cards": 2,
+            "probability": 0.731
+          },
+          {
+            "cards": 3,
+            "probability": 0.861
+          }
+        ]
+      }
+    },
+    "black_noddy": {
+      "common_name": "Black Noddy",
+      "probability_formula": "P(birdfeeder contains [fish] after reset) = 0.598",
+      "expected_value": "E([fish]) = 0.833"
+    },
+    "black_skimmer": {
+      "common_name": "Black Skimmer",
+      "expected_value": "E([fish]) = 0.481",
+      "note": "See Anhinga for probability table"
+    },
+    "black_shouldered_kite": {
+      "common_name": "Black-Shouldered Kite",
+      "probability_formula": "P(birdfeeder contains [rodent] after reset) = 0.598",
+      "expected_value": "E([egg]) = 1.794",
+      "probability_table": {
+        "description": "Number of eggs when giving [rodent] away",
+        "outcomes": [
+          {
+            "eggs": 0,
+            "probability": 0.402
+          },
+          {
+            "eggs": 3,
+            "probability": 0.598
+          }
+        ]
+      }
+    },
+    "black_and_white_warbler": {
+      "common_name": "Black-and-White Warbler",
+      "probability_formula": "P([invertebrate]) = 0.667"
+    },
+    "brahminy_kite": {
+      "common_name": "Brahminy Kite",
+      "probability_formula": "P(rolling [rodent] or [fish]) = 0.579",
+      "probability_notes": "Multi-roll risk/reward mechanic with 57.9% chance per roll",
+      "note": "See American Kestrel for probability table"
+    },
+    "blue_duck": {
+      "common_name": "Blue Duck",
+      "probability_formula": "P(birdfeeder contains [rodent] after reset) = 0.402"
+    },
+    "blue_winged_teal": {
+      "common_name": "Blue-Winged Teal",
+      "expected_value": "E([card]) = 1.667",
+      "probability_formula": "P(birdfeeder contains [seed] after reset) = 0.868",
+      "probability_table": {
+        "description": "P(n [card])",
+        "outcomes": [
+          {
+            "n": 0,
+            "probability": 0.132
+          },
+          {
+            "n": 1,
+            "probability": 0.329
+          },
+          {
+            "n": 2,
+            "probability": 0.329
+          },
+          {
+            "n": 3,
+            "probability": 0.165
+          },
+          {
+            "n": 4,
+            "probability": 0.0412
+          },
+          {
+            "n": 5,
+            "probability": "1 in 243"
+          }
+        ]
+      }
+    },
+    "broad_winged_hawk": {
+      "common_name": "Broad-Winged Hawk",
+      "expected_value": "E([rodent]) = 0.481",
+      "note": "See American Kestrel for probability table"
+    },
+    "brown_falcon": {
+      "common_name": "Brown Falcon",
+      "probability_formula": "P(food cost includes [invertebrate] or [rodent]) = 0.708"
+    },
+    "burrowing_owl": {
+      "common_name": "Burrowing Owl",
+      "expected_value": "E([rodent]) = 0.481",
+      "note": "See American Kestrel for probability table"
+    },
+    "common_merganser": {
+      "common_name": "Common Merganser",
+      "expected_value": "E([fish]) = 0.481",
+      "note": "See Anhinga for probability table"
+    },
+    "coopers_hawk": {
+      "common_name": "Cooper's Hawk",
+      "probability_formula": "P(wingspan < 75cm) = 0.706"
+    },
+    "eastern_screech_owl": {
+      "common_name": "Eastern Screech-Owl",
+      "expected_value": "E([rodent]) = 0.481",
+      "note": "See American Kestrel for probability table"
+    },
+    "eurasian_eagle_owl": {
+      "common_name": "Eurasian Eagle-Owl",
+      "probability_notes": "Complex calculation based on cumulative wingspan probabilities",
+      "probability_formula": "P(total wingspan < 110cm) = 0.646",
+      "expected_value": "E([card]) = 1.136"
+    },
+    "eurasian_kestrel": {
+      "common_name": "Eurasian Kestrel",
+      "probability_formula": "P(rolling [rodent]) = 0.421"
+    },
+    "eurasian_marsh_harrier": {
+      "common_name": "Eurasian Marsh-Harrier",
+      "probability_notes": "Complex calculation based on cumulative wingspan probabilities",
+      "probability_formula": "P(total wingspan < 110cm) = 0.646",
+      "expected_value": "E([card]) = 1.136",
+      "note": "See Eurasian Eagle-Owl for probability table"
+    },
+    "ferruginous_hawk": {
+      "common_name": "Ferruginous Hawk",
+      "expected_value": "E([rodent]) = 0.481",
+      "note": "See American Kestrel for probability table"
+    },
+    "golden_eagle": {
+      "common_name": "Golden Eagle",
+      "probability_formula": "P(wingspan < 100cm) = 0.817"
+    },
+    "great_cormorant": {
+      "common_name": "Great Cormorant",
+      "probability_formula": "P(rolling [fish]) = 0.306"
+    },
+    "great_eared_nightjar": {
+      "common_name": "Great Eared Nightjar",
+      "expected_value": "E([invertebrate]) varies by deck composition"
+    },
+    "great_grey_owl": {
+      "common_name": "Great Grey Owl",
+      "expected_value": "E([rodent] or [card]) = 0.933",
+      "probability_formula": "P(food cost includes [rodent]) = 0.515"
+    },
+    "great_horned_owl": {
+      "common_name": "Great Horned Owl",
+      "probability_formula": "P(wingspan < 100cm) = 0.817",
+      "note": "See Golden Eagle for probability table"
+    },
+    "greater_roadrunner": {
+      "common_name": "Greater Roadrunner",
+      "probability_formula": "P(wingspan < 50cm) = 0.553"
+    },
+    "greater_spotted_eagle": {
+      "common_name": "Greater Spotted Eagle",
+      "probability_notes": "Complex calculation based on tray composition",
+      "expected_value": "E([card]) = 3.531"
+    },
+    "grey_butcherbird": {
+      "common_name": "Grey Butcherbird",
+      "probability_formula": "P(wingspan < 40cm) = 0.466",
+      "expected_value": "E([rodent] or [card]) = 0.931"
+    },
+    "grey_shrikethrush": {
+      "common_name": "Grey Shrikethrush",
+      "probability_formula": "P(birdfeeder contains [rodent] after reset) = 0.598",
+      "expected_value": "E([rodent]) = 0.833"
+    },
+    "gyrfalcon": {
+      "common_name": "Gyrfalcon",
+      "probability_formula": "P(at least 1 card with wingspan < 100cm) = 0.994",
+      "expected_value": "E([card]) = 2.445"
+    },
+    "laughing_kookaburra": {
+      "common_name": "Laughing Kookaburra",
+      "probability_formula": "P(birdfeeder contains [rodent] or [fish] or [invertebrate] after reset) = 0.996"
+    },
+    "little_penguin": {
+      "common_name": "Little Penguin",
+      "expected_value": "E([fish] or [card]) = 1.084",
+      "probability_formula": "P(food cost includes [fish]) = 0.578"
+    },
+    "mississippi_kite": {
+      "common_name": "Mississippi Kite",
+      "expected_value": "E([rodent]) = 0.481",
+      "note": "See American Kestrel for probability table"
+    },
+    "northern_gannet": {
+      "common_name": "Northern Gannet",
+      "note": "See supplemental table. for probability table"
+    },
+    "northern_harrier": {
+      "common_name": "Northern Harrier",
+      "probability_formula": "P(wingspan < 75cm) = 0.706",
+      "note": "See Barred Owl for probability table"
+    },
+    "northern_saw_whet_owl": {
+      "common_name": "Northern Saw-Whet Owl",
+      "note": "See probability table for number of dice not in birdfeeder",
+      "probability_table": {
+        "description": "Number of dice not in birdfeeder",
+        "outcomes": [
+          {
+            "dice": 0,
+            "probability": 0
+          },
+          {
+            "dice": 1,
+            "probability": 0.167
+          },
+          {
+            "dice": 2,
+            "probability": 0.306
+          },
+          {
+            "dice": 3,
+            "probability": 0.421
+          },
+          {
+            "dice": 4,
+            "probability": 0.518
+          }
+        ]
+      },
+      "expected_value": "E([rodent]) = 0.481"
+    },
+    "peregrine_falcon": {
+      "common_name": "Peregrine Falcon",
+      "probability_formula": "P(wingspan < 100cm) = 0.817",
+      "note": "See Golden Eagle for probability table"
+    },
+    "philippine_eagle": {
+      "common_name": "Philippine Eagle",
+      "probability_formula": "P(rolling [rodent]) = 0.355",
+      "note": "See supplemental table. for probability table"
+    },
+    "piping_plover": {
+      "common_name": "Piping Plover",
+      "probability_formula": "P(rolling [invertebrate]) = 0.704"
+    },
+    "prairie_falcon": {
+      "common_name": "Prairie Falcon",
+      "probability_formula": "P(wingspan < 65cm or cache [rodent]) = 0.956",
+      "note": "See Forest Owlet for probability table"
+    },
+    "red_shouldered_hawk": {
+      "common_name": "Red-Shouldered Hawk",
+      "probability_formula": "P(wingspan < 75cm) = 0.706",
+      "note": "See Barred Owl for probability table"
+    },
+    "red_tailed_hawk": {
+      "common_name": "Red-Tailed Hawk",
+      "probability_formula": "P(wingspan < 75cm) = 0.706",
+      "note": "See Barred Owl for probability table"
+    },
+    "rhinoceros_auklet": {
+      "common_name": "Rhinoceros Auklet",
+      "probability_formula": "P(rolling [fish]) = 0.306"
+    },
+    "rufous_night_heron": {
+      "common_name": "Rufous Night-Heron",
+      "probability_formula": "P(bird can live in [wetland]) = 0.481"
+    },
+    "rufous_owl": {
+      "common_name": "Rufous Owl",
+      "note": "See probability table for number of cards in bird tray",
+      "probability_table": {
+        "description": "Number of cards in bird tray when power is activated",
+        "outcomes": [
+          {
+            "cards": 0,
+            "probability": 0
+          },
+          {
+            "cards": 1,
+            "probability": 0.689
+          },
+          {
+            "cards": 2,
+            "probability": 0.904
+          },
+          {
+            "cards": 3,
+            "probability": 0.97
+          }
+        ]
+      },
+      "probability_formula": "P(wingspan < 75cm) = 0.706"
+    },
+    "sri_lanka_frogmouth": {
+      "common_name": "Sri Lanka Frogmouth",
+      "probability_formula": "P(rolling [invertebrate]) = 0.333"
+    },
+    "stork_billed_kingfisher": {
+      "common_name": "Stork-Billed Kingfisher",
+      "note": "See probability table for number of wetland birds",
+      "probability_table": {
+        "description": "Number of wetland birds when power is activated",
+        "outcomes": [
+          {
+            "wetland_birds": 1,
+            "probability": 0.166
+          },
+          {
+            "wetland_birds": 2,
+            "probability": 0.306
+          },
+          {
+            "wetland_birds": 3,
+            "probability": 0.421
+          },
+          {
+            "wetland_birds": 4,
+            "probability": 0.518
+          },
+          {
+            "wetland_birds": 5,
+            "probability": 0.598
+          }
+        ]
+      }
+    },
+    "tawny_frogmouth": {
+      "common_name": "Tawny Frogmouth",
+      "probability_formula": "P(birdfeeder contains [rodent] or [invertebrate] after reset) = 0.969"
+    },
+    "tufted_puffin": {
+      "common_name": "Tufted Puffin",
+      "note": "See supplemental table for expected values"
+    },
+    "wedge_tailed_eagle": {
+      "common_name": "Wedge-Tailed Eagle",
+      "probability_formula": "P(wingspan > 65cm) = 0.358",
+      "expected_value": "E([rodent] or [card]) = 0.715"
+    },
+    "western_screech_owl": {
+      "common_name": "Western Screech-Owl",
+      "note": "See supplemental table. for probability table"
+    },
+    "white_bellied_sea_eagle": {
+      "common_name": "White-Bellied Sea-Eagle",
+      "probability_formula": "P(birdfeeder contains [rodent] or [fish] after reset) = 0.868",
+      "note": "See Desert Wheatear for probability table"
+    },
+    "white_faced_heron": {
+      "common_name": "White-Faced Heron",
+      "probability_formula": "P(birdfeeder contains [fish] after reset) = 0.598",
+      "expected_value": "E([fish]) = 0.833",
+      "note": "See American Kestrel for probability table"
+    },
+    "yellow_eyed_penguin": {
+      "common_name": "Yellow-Eyed Penguin",
+      "probability_formula": "P(food cost includes [fish]) = 0.400"
+    }
+  },
+  "general_probabilities": {
+    "dice_probabilities": {
+      "single_die": {
+        "invertebrate": 0.333,
+        "seed": 0.333,
+        "fish": 0.167,
+        "fruit": 0.167,
+        "rodent": 0.167,
+        "nectar": 0.333
+      },
+      "birdfeeder_reset": {
+        "expected_invertebrate": 1.667,
+        "expected_seed": 1.667,
+        "expected_fish": 0.833,
+        "expected_fruit": 0.833,
+        "expected_rodent": 0.833,
+        "expected_nectar": 1.667
+      }
+    }
+  }
+}

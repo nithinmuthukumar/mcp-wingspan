@@ -1,0 +1,1437 @@
+ℙ([resource]): probability that you will gain [resource]
+𝔼([resource]): expected number of [resource] gained
+Acadian Flycatcher
+ℙ(
+ +
+ ) = 0.635
+■ Draw and discard 1
+ from the deck.
+If it has
+ in its food cost, gain
+1
+ from the supply and cache 1
+from the supply on this bird.
+American Kestrel (
+ )
+ *
+■
+ Roll all dice not in birdfeeder. If
+any are [food type], cache 1 [food type]
+from the supply on this bird.
+ℙ(
+ )
+0 0
+1 0.167
+2 0.306
+3 0.421
+4 0.518
+: number of dice not in birdfeeder
+Anhinga (
+ )
+ *
+(See American Kestrel)
+Australian Shelduck
+ *
+■ Draw 1 face-up
+ from the tray with a
+or
+ nest. You may reset or reﬁll
+the tray before doing so.
+ℙ(
+ )
+0 0.706
+1 0.805
+2 0.871
+3 0.914
+: number of cards in bird tray when
+power is activated
+Barn Owl (
+ )
+ *
+(See American Kestrel)
+Barred Owl
+ ℙ(
+ ) = 0.706
+■
+ Look at a
+ from the deck. If
+< 75 cm, tuck it behind this bird. If
+not, discard it.
+Black Drongo
+ *
+■ Discard any number of
+ from the
+tray then reﬁll it. If at least one of the
+discarded birds is a
+ bird, lay 1
+ on
+this bird.
+ℙ(
+ )
+0 0
+1 0.481
+2 0.731
+3 0.861
+: number of cards in bird tray when
+power is activated
+Black Noddy
+ ℙ(
+ ) = 0.598
+𝔼(
+ ) = 0.833
+■
+ Reset the birdfeeder and gain all
+, if there are any. You may discard
+any of these
+ to tuck that many
+from the deck behind this bird in-
+stead.
+n ℙ(n
+ )
+0 0.402
+1 0.402
+2 0.161
+3 0.0322
+4 1 in 311
+5 1 in 7,776
+Black Skimmer (
+ )
+ *
+(See American Kestrel)
+Black-and-White Warbler
+ *
+■ Roll any 1
+ . From the supply, gain ei-
+ther 1 of that food or 1 food showing
+on the opposite side.
+ℙ(
+ )
+0.667
+0.667
+0.333
+0.333
+0.333
+(
+ ) 0.667
+Black-Shouldered Kite
+ℙ(
+ ) = 0.598
+■
+ Reset the birdfeeder and gain 1
+, if there is one. You may give it to
+another player; if you do, lay up to 3
+on this bird.
+𝔼(
+ )
+0 1.794
+1 1.196
+2 0.598
+3 0
+: number of eggs on the Black-
+Shouldered Kite when power is activated
+Blue Duck
+ ℙ(
+ ) = 0.402
+■ Reset the birdfeeder. If there are no
+in the birdfeeder, lay 1
+ on this
+bird.
+Blue-Winged Teal
+𝔼(
+ ) = 1.667
+ℙ(
+ ) = 0.868
+■
+ Reset the birdfeeder, then for each
+in the birdfeeder, draw 1
+ . You
+may tuck any or all of them behind
+this bird.
+n ℙ(n
+ )
+0 0.132
+1 0.329
+2 0.329
+3 0.165
+4 0.0412
+5 1 in 243
+Brahminy Kite
+ *
+■
+ Choose any 3
+ . Roll them up to 3
+times. Each time, if you roll at least 1
+or
+ , cache 1 here. If not, stop
+and return all food cached here this
+turn.
+rolls ℙ(
+ ) 𝔼(
+ ) Δ𝔼(
+ )
+1 0.704 0.704 0.704
+2 0.495 0.990 0.407
+3 0.348 1.045 0.111
+ℙ(
+ ) probability that any food is
+gained if the die is rolled the
+given number of times
+𝔼(
+ ) expected number of food
+gained with if the die is rolled
+the given number of times
+Δ𝔼(
+ ) marginal number of food
+gained by the speciﬁed roll
+Broad-Winged Hawk (
+ )
+ *
+(See American Kestrel)
+Brown Falcon
+ ℙ(
+ ) = 0.708
+■
+ Look at a
+ from the deck. If its
+food cost includes an
+ or a
+ , tuck
+it behind this bird. If not, discard it.
+Bullﬁnch
+ ℙ(
+ or
+ ) = 0.969
+■ Reset the birdfeeder. If you do, gain 1
+or
+ from the birdfeeder after re-
+setting.
+ℙ(
+ )
+0.868
+0.598
+Burrowing Owl (
+ )
+ *
+(See American Kestrel)
+Common Crane
+ ℙ(
+ ) = 0.412
+■ If the
+ on the top of the discard pile
+has
+ in its food cost, gain 1
+ from
+the supply.
+Common Little Bittern
+ *
+■ Gain 1 face-up
+ that can live in
+ .
+ℙ(
+ )
+0 0
+1 0.482
+2 0.732
+3 0.862
+: number of cards in bird tray when
+power is activated
+Common Merganser (
+ )
+ *
+(See American Kestrel)
+Common Wood Pigeon
+ *
+■ If any 2
+ in the birdfeeder show the
+same face, gain 1 of them.
+ℙ(
+ )
+1 0.907
+2 0.167
+3 0.444
+4 0.722
+5 0.907
+(See supplemental table.)
+Cooper’ s Hawk
+ ℙ(
+ ) = 0.706
+(See Barred Owl)
+Desert Wheatear (
+ )
+ *
+■ For each bird in your [habitat] with an
+egg on it, roll any 1
+ . Choose 1 type
+of food you rolled, and gain 1 of that
+food from the supply.
+ℙ
+,
+ ,(
+ )
+ ,
+ ,
+0 0 0
+1 0.333 0.167
+2 0.556 0.306
+3 0.704 * 0.421
+4 0.802 * 0.518
+5 0.868 * 0.598
+: number of birds in this bird’s habitat.
+*When playing with Oceania Expansion dice and
+ﬂock mode, the probability of having the option to
+gain
+ is 0.556 whenever there are ≥2 birds in
+the habitat, assuming you select both of the nectar
+dice.
+Eastern Screech-Owl (
+ )
+ *
+(See American Kestrel)
+Eleonora’ s Falcon
+ *
+■
+ Roll all dice not in the birdfeeder. If
+any are
+ , place 1
+ on this card.
+ℙ(
+ ) = 0 if there are at least 2
+ on
+this bird; otherwise:
+ℙ(
+ )
+0 0
+1 0.167
+2 0.306
+3 0.421
+4 0.518
+: number of dice not in birdfeeder
+Eurasian Eagle-Owl
+ℙ(
+ ) = 0.646*
+𝔼(
+ ) = 1.136*
+■
+ Up to 3 times, draw 1
+ from the
+deck. When you stop, if the birds’ to-
+tal wingspan is less than 110cm, tuck
+them behind this bird. If not, discard
+them.
+For the strategy maximizing 𝔼(
+ )(see
+footnote):
+n ℙ(n
+ )
+0 0.354
+1 0.190
+2 0.422
+3 0.0336
+When drawing n
+ unconditionally:
+n
+ ℙ(
+ ) 𝔼(
+ )
+1 0.849 0.849
+2 0.517 1.034
+3 0.200 0.599
+*Assuming strategy maximizing 𝔼(
+ ):
+• Draw a second card if the ﬁrst bird’s
+wingspan is ≤ 64cm.
+• Draw a third card if the sum of the ﬁrst two
+birds’ wingspans is ≤ 39cm.
+Eurasian Kestrel
+ ℙ(
+ ) = 0.421
+■
+ Roll any 3
+ . If you roll at least 1
+, cache 1
+ on this bird.
+Eurasian Marsh-Harrier
+ℙ(
+ ) = 0.646*
+𝔼(
+ ) = 1.136*
+(See Eurasian Eagle-Owl)
+Eurasian Wigeon
+ *
+■ Draw 1 face-up
+ from the tray with
+in its food cost. You may reset or
+reﬁll the tray before doing so.
+ℙ(
+ )
+0 0.797
+1 0.881
+2 0.930
+3 0.959
+: number of cards in bird tray when
+power is activated
+European Bee-Eater
+ℙ(
+ ) = 0.868
+■ Reset the birdfeeder. If you do, gain 1
+from the birdfeeder after resetting.
+European Honey Buzzard
+ℙ(
+ ) = 0.868
+𝔼(
+ ) = 1.667
+■ Reset the birdfeeder. If you do, gain all
+in the birdfeeder after resetting.
+n ℙ(n
+ )
+0 0.132
+1 0.329
+2 0.329
+3 0.165
+4 0.0412
+5 1 in 243
+Fernbird
+ ℙ(
+ or
+ ) = 0.635
+■ Draw 1
+ from the deck. If it has
+ in
+its food cost, you may discard it to lay
+1
+ on this bird or keep it. If not, dis-
+card it.
+Ferruginous Hawk (
+ )
+ *
+(See American Kestrel)
+Forest Owlet (
+ )
+ *
+■
+ Choose any 2
+ . Roll them up to 3
+times. Each time, if you roll at least 1
+or [food type], cache 1 here. If not,
+stop and return all food cached here
+this turn.
+rolls ℙ(
+ ) 𝔼(
+ ) Δ𝔼(
+ )
+1 0.750 0.750 0.750
+2 0.563 1.125 0.500
+3 0.422 1.266 0.250
+ℙ(
+ ) probability that any food is
+gained if the die is rolled the
+given number of times
+𝔼(
+ ) expected number of food
+gained with if the die is rolled
+the given number of times
+Δ𝔼(
+ ) marginal number of food
+gained by the speciﬁed roll
+Galah
+ ℙ(
+ ) = 0.868*
+■
+ Choose 1 other player. They reset
+the birdfeeder and gain a
+ , if there
+is one. You tuck 2
+ from the deck
+behind this bird.
+*Probability is for opponent’s success.
+Golden Eagle
+ ℙ(
+ ) = 0.817
+■
+ Look at a
+ from the deck. If
+< 100 cm, tuck it behind this bird. If
+not, discard it.
+Great Cormorant
+ ℙ(
+ ) = 0.306
+■
+ You may move 1
+ from this bird
+to your supply. Then, roll any 2
+ .
+If any are
+ , cache 1
+ on this bird
+from the supply.
+Great-Eared Nightjar
+𝔼(
+ ) = 1.055
+ℙ(
+ ) = 0.514
+■
+ Draw cards from the deck until you
+draw a non-
+ bird. For each
+ bird
+drawn, cache 1
+ from the supply on
+this bird; discard the drawn cards.
+n ℙ(n
+ )
+0 0.486
+1 0.250
+2 0.129
+3 0.0661
+4 0.0339
+5 0.0173
+6 1 in 113
+7 1 in 221
+8 1 in 434
+9 1 in 854
+⋮ ⋮
+Great Grey Owl
+ 𝔼(
+ ) = 0.933
+ℙ(
+ ) = 0.515
+■
+ Draw and discard 5
+ from the
+deck. For each
+ in their food costs,
+cache 1
+ from the supply on this
+bird.
+n ℙ(n
+ )
+0 0.485
+1 0.265
+2 0.138
+3 0.0745
+4 0.0255
+5 1 in 114
+6 1 in 368
+7 1 in 1,520
+8 1 in 6,304
+9 1 in 31,239
+10 1 in 185,015
+11 1 in 1,138,088
+12 1 in 9,311,437
+13 1 in 90,932,006
+14 1 in 1,026,996,775
+15 1 in 29,098,241,964
+Great Horned Owl
+ ℙ(
+ ) = 0.817
+(See Golden Eagle)
+Great Tit
+ *
+■ Reset the birdfeeder. If you do, gain 1
+from the birdfeeder after resetting.
+ℙ(
+ )
+0.868
+0.868
+0.598
+0.598
+0.598
+(
+ )
+{standard 0.868
+ﬂock 0.556
+Greater Roadrunner
+ℙ(
+ ) = 0.553
+■
+ Look at a
+ from the deck. If
+< 50 cm, tuck it behind this bird. If
+not, discard it.
+Greater Spotted Eagle
+ *
+■
+ Draw any number of
+ from the
+tray with total wingspan less than
+45cm and tuck them behind this bird.
+You may reﬁll the tray before doing so.
+(See supplemental table.)
+Green Bee-Eater
+ ℙ(
+ ) = 0.421
+■
+ If there is at least 1 bird on the tray
+that has
+ in its food cost, tuck 1 of
+them behind this bird.
+ℙ(
+ )
+0 0
+1 0.514
+2 0.765
+3 0.886
+: number of cards in bird tray when
+power is activated
+Grey Butcherbird
+ℙ(
+ +
+ ) = 0.466
+𝔼(
+ +
+ ) = 0.931
+■
+ Look at a
+ from the deck. If its
+wingspan is less than 40cm, tuck it
+behind this bird and cache 1
+ from
+the supply on this bird. If not, discard
+it.
+Grey Shrikethrush
+ℙ(
+ ) = 0.598
+𝔼(
+ ) = 0.833
+■
+ Reset the birdfeeder and gain all
+, if there are any. You may cache
+any or all of them on this bird.
+n ℙ(n
+ )
+0 0.402
+1 0.402
+2 0.161
+3 0.0322
+4 1 in 311
+5 1 in 7,776
+Grey Teal
+ ℙ(
+ ) = 0.859
+■ Look at 3
+ from the deck. Keep 1
+bird, if there is one. You may add
+it to your hand or tuck it behind this
+bird. Discard the other cards.
+Gyrfalcon
+ ℙ(
+ ) = 0.994
+■ Draw 3
+ from the deck. Tuck 1 with
+wingspan less than 100cm (if avail-
+able) behind this bird; return the other
+cards, in any order, to the top of the
+deck.
+Number of choices:
+n ℙ(n
+ )
+0 1 in 162
+1 0.0832
+2 0.370
+3 0.541
+𝔼(> 100 cm) = 2.445
+Hawﬁnch
+ ℙ(
+ ) = 0.861
+■ Reset the birdfeeder. If you do, gain 1
+from the birdfeeder after resetting.
+Ivory Gull
+ ℙ(
+ ) = 0.992
+■ Choose a food in the cost of the
+ on
+top of the discard pile. Cache 1 of that
+food from the supply on this bird. You
+may spend food on this bird when ac-
+tivating a bird power.
+ℙ(
+ )
+0.743
+0.526
+0.299
+0.383
+0.287
+(
+ ) 0.192
+Laughing Kookaburra
+ℙ(
+ ,
+ , or
+ ) = 0.996
+■
+ Reset the birdfeeder. If you do,
+gain 1
+ ,
+ , or
+ , if there is one.
+ℙ(
+ )
+0.868
+0.598
+0.598
+Little Egret
+ ℙ(
+ ) = 0.481*
+■ Draw 1
+ from the deck and add it to
+your hand. All other players draw 1
+from the deck and keep it if it can
+live in
+ .
+*Probability is for (each) opponent’s success.
+Little Penguin
+ 𝔼(
+ ) = 1.084
+ℙ(
+ ) = 0.578
+■
+ Draw and discard 5
+ from the
+deck. For each
+ in their food costs,
+cache 1
+ from the supply on this
+bird.
+n ℙ(n
+ )
+0 0.422
+1 0.271
+2 0.175
+3 0.0843
+4 0.0320
+5 0.0111
+6 1 in 318
+7 1 in 1,263
+8 1 in 5,782
+9 1 in 31,694
+10 1 in 196,057
+11 1 in 1,525,141
+12 1 in 14,722,638
+13 1 in 184,055,145
+14 1 in 4,888,504,650
+15 1 in 611,063,081,244
+Luzon Bleeding-Heart
+ℙ(
+ ) = 0.784*
+𝔼(
+ ) = 0.872*
+■ Up to 3 times, draw 1
+ from the deck.
+When you stop, if the total point value
+is less than 6, tuck all drawn cards
+behind this bird. Otherwise discard
+them.
+For the strategy maximizing 𝔼(
+ )(see
+footnote):
+n ℙ(n
+ )
+0 0.216
+1 0.697
+2 0.0854
+3 1 in 784
+When drawing n
+ unconditionally:
+n
+ ℙ(
+ ) 𝔼(
+ )
+1 0.820 0.820
+2 0.228 0.455
+3 0.0350 0.105
+*Assuming strategy maximizing 𝔼(
+ ):
+• Draw a second card if the ﬁrst bird’s score
+is ≤ 1.
+• Draw a third card if the sum of the ﬁrst two
+birds’ scores is 0.
+Masked Lapwing
+core game dice: 𝔼(
+ ) = 3.531
+nectar dice: 𝔼(
+ ) = 4.399
+nectar ﬂock: 𝔼(
+ ) = 4.087
+□ Reset the birdfeeder, then, for each
+type of food in the birdfeeder, gain 1
+of that type.
+ℙ(
+ )
+0.868
+0.868
+0.598
+0.598
+0.598
+(
+ )
+{standard 0.868
+ﬂock 0.556
+(See supplemental table.)
+Mississippi Kite (
+ )
+ *
+(See American Kestrel)
+Mountain Quail
+𝔼(
+ ) = 2.141
+■
+ Reset the birdfeeder, then choose
+a
+ . Remove all
+ showing the cho-
+sen face. For each, lay 1
+ on this
+bird.
+n ℙ(n
+ )
+1 0.0926
+2 0.694
+3 0.193
+4 0.0193
+5 1 in 1,296
+Musk Duck
+ *
+■ Draw 1 face-up
+ from the tray with a
+or
+ nest. You may reset or reﬁll
+the tray before doing so.
+ℙ(
+ )
+0 0.748
+1 0.841
+2 0.900
+3 0.937
+: number of cards in bird tray when
+power is activated
+New Zealand Scaup
+ℙ(
+ ) = 0.635
+ℙ(
+ ) = 0.365
+■ Draw 1
+ from the deck. If it has
+in its food cost, discard it and gain
+1
+ from the supply. Otherwise, tuck
+it behind this bird.
+North Island K ¯okako
+core game dice: ℙ(
+ ) = 0.598
+nectar dice: ℙ(
+ ) = 0.868
+nectar ﬂock: ℙ(
+ ) = 0.743
+■ You may reset the birdfeeder. Then
+gain 1
+ or
+ from the birdfeeder, if
+available.
+ℙ(
+ )
+0.598
+(
+ )
+{standard 0.868
+ﬂock 0.556
+Northern Gannet
+ *
+■
+ Roll all dice not in birdfeeder. If any
+are a
+ , gain that many
+ from the
+supply and cache them on this bird.
+(See supplemental table.)
+Northern Harrier
+ ℙ(
+ ) = 0.706
+(See Barred Owl)
+Northern Saw-Whet Owl
+ *
+■
+ Roll all dice not in birdfeeder. If
+you roll at least 1
+ , gain 1
+ from
+the supply and cache 1
+ on this bird
+from the supply.
+ℙ(
+ )
+0 0
+1 0.167
+2 0.306
+3 0.421
+4 0.518
+: number of dice not in birdfeeder
+Olive-Backed Sunbird
+ *
+■ Each player may roll any 1
+ and gain
+that food from the supply.
+ℙ(
+ )
+0.333
+0.333
+0.167
+0.167
+0.167
+(
+ ) 0.333
+*Probabilities are for each player.
+Peregrine Falcon
+ ℙ(
+ ) = 0.817
+(See Golden Eagle)
+Philippine Eagle
+ ℙ(
+ ) = 0.355
+■
+ Roll all 5
+ . You may reroll any
+number of
+ , up to 2 times. If at least
+3
+ are showing when you stop,
+draw 2 bonus cards and keep 1. Re-
+set the birdfeeder.
+(See supplemental table.)
+Piping Plover
+ ℙ(
+ ) = 0.704
+■ Roll any 1
+ up to 3 times. If you roll
+at least 1
+ , cache 1
+ from the sup-
+ply on this bird.
+Plumbeous Redstart
+ℙ(
+ ) = 0.796*
+■ Draw 1
+ from the deck and add it
+to your hand. All other players draw
+1
+ from the deck and add it to their
+hand if the bird has a
+ or
+ in its
+food cost.
+*Probability is for (each) opponent’s success.
+Prairie Falcon
+ ℙ(
+ ) = 0.956
+■ Tuck 1
+ from the tray with wingspan
+less than 65cm behind this bird, or
+cache 1
+ from the birdfeeder on this
+bird, if available.
+Purple Heron (
+ )
+ *
+(See Forest Owlet)
+Purple Sunbird
+ *
+■ Reset the birdfeeder. Starting with
+you, each player gains 1
+ from the
+birdfeeder.
+ℙ(
+ )*
+0.868
+0.868
+0.598
+0.598
+0.598
+(
+ )
+{standard 0.868
+ﬂock 0.556
+*Probabilities are for activating player.
+Pyrrhuloxia
+ 𝔼(
+ ) = 1.667
+𝔼(
+ ) = 3.333
+□ Reset the birdfeeder and gain all
+ ,
+if available. For each
+ remaining in
+the birdfeeder, tuck 1
+ from the deck
+behind this bird.
+ℙ(n
+ ) ℙ(n
+ )
+0 0.132 1 in 243
+1 0.329 0.0412
+2 0.329 0.165
+3 0.165 0.329
+4 0.0412 0.329
+5 1 in 243 0.132
+Red-Shouldered Hawk
+ℙ(
+ ) = 0.706
+(See Barred Owl)
+Red-Tailed Hawk
+ ℙ(
+ ) = 0.706
+(See Barred Owl)
+Red-Wattled Lapwing
+ℙ(
+ ) = 0.329
+■ Discard any number of
+ from the
+tray, then reﬁll it. If at least 1 of the
+discarded birds is a
+ , lay 1
+ on this
+bird.
+Rhinoceros Auklet
+ ℙ(
+ ) = 0.306
+■
+ Roll any 2
+ . If you roll at least 1
+, cache 1
+ from the supply on this
+bird. All players may discard 1
+ from
+their hand to gain 1
+ from the sup-
+ply.
+Royal Spoonbill
+ *
+■ Draw 1 face-up
+ from the tray with a
+or
+ nest. You may reset or reﬁll
+the tray before doing so.
+ℙ(
+ )
+0 0.666
+1 0.769
+2 0.840
+3 0.889
+: number of cards in bird tray when
+power is activated
+Ruddy Turnstone
+ℙ(
+ ) = 0.635
+■ Draw and discard 1
+ from the deck.
+If it has
+ in its food cost, gain 1
+from the supply.
+Rufous Night-Heron
+ℙ(
+ ) = 0.481
+■
+ Look at a
+ from the deck. If it can
+live in
+ , tuck it behind this bird. If
+not, discard it.
+Rufous Owl
+ *
+■
+ Draw 1 face-up
+ from the tray
+with a wingspan less than 75cm and
+tuck it behind this bird.
+ℙ(
+ )
+0 0
+1 0.689
+2 0.904
+3 0.970
+: number of cards in bird tray when
+power is activated
+Scarlet Tanager
+ℙ(
+ and/or
+ ) = 0.969*
+■ You may reset the birdfeeder. Gain 1
+and/or 1
+ from the birdfeeder. If
+you do, all other players may gain 1
+or 1
+ from the supply.
+ℙ(
+ )*
+0.868
+0.598
+and
+ 0.498
+*Probabilities are for after reset of birdfeeder.
+Snowy Egret (
+ )
+ *
+(See American Kestrel)
+Squacco Heron
+ *
+■ Gain 1 face-up
+ that can live in
+ .
+ℙ(
+ )
+0 0
+1 0.481
+2 0.731
+3 0.861
+: number of cards in bird tray when
+power is activated
+Sri Lanka Frogmouth
+ℙ(
+ ) = 0.333
+■
+ Roll any 1
+ . If you roll a
+ ,
+cache 1
+ from the supply on this
+bird. All players may discard 1
+ from
+their hand to gain 1
+ from the sup-
+ply.
+Stitchbird
+ 𝔼(
+ ) = 1.376
+■ Discard 1
+ to draw and discard 1
+from the deck. If it has a beak that
+points left, lay 2
+ on this bird; other-
+wise, lay 1
+ on this bird.
+beak ℙ
+left 0.417
+otherwise 0.583
+Stork-Billed Kingﬁsher
+ *
+■
+ Choose any 1
+ . Roll it once for
+each of your
+ birds. If you roll at
+least 1
+ , gain 1 from the supply. You
+may cache it on this bird.
+ℙ(
+ )
+1 0.166
+2 0.306
+3 0.421
+4 0.518
+5 0.598
+: number of birds in your
+ when
+power is activated
+Swainson’ s Hawk
+ ℙ(
+ ) = 0.706
+(See Barred Owl)
+Tawny Frogmouth
+ℙ(
+ or
+ ) = 0.969
+■
+ Reset the birdfeeder. Cache 1
+or 1
+ from the birdfeeder (if
+available) on this bird.
+Tufted Pufﬁn
+ *
+■
+ Roll all dice not in the birdfeeder 3
+consecutive times. Each time, cache
+all
+ rolled on this bird.
+𝔼(
+ )
+0 0
+1 0.500
+2 1.000
+3 1.500
+4 2.000
+: number of dice not in birdfeeder
+(See supplemental table.)
+Wedge-Tailed Eagle
+ℙ(
+ +
+ ) = 0.358
+𝔼(
+ +
+ ) = 0.715
+■
+ Look at a
+ from the deck. If its
+wingspan is over 65cm, tuck it behind
+this bird and cache 1
+ from the sup-
+ply on this bird. If not, discard it.
+Western Screech-Owl
+ *
+■
+ Roll all
+ that are in the bird-
+feeder. Cache 1
+ and/or 1
+ on
+this bird, if available, then reset the
+birdfeeder.
+𝔼(
+ +
+ )
+1 0.500
+2 0.861
+3 1.125
+4 1.320
+5 1.466
+: number of dice not in birdfeeder
+(See supplemental table.)
+White-Bellied Sea-Eagle
+ℙ(
+ ) = 0.868
+■
+ Reset the birdfeeder. Gain 1
+ or 1
+from the birdfeeder, if there is one,
+and cache it on this bird.
+White-Browed Tit-Warbler (
+ )
+ *
+(See Desert Wheatear)
+White-Faced Heron
+ℙ(
+ ) = 0.598
+𝔼(
+ ) = 0.833
+■
+ Reset the birdfeeder and gain all
+, if there are any. You may cache
+any or all of them on this bird.
+White-Faced Ibis (
+ ) *
+(See American Kestrel)
+White-Throated Kingﬁsher
+ *
+■
+ Choose any 1
+ . Roll it up to 3
+times. Each time, if you roll a
+ ,
+ ,
+or
+ , cache 1 here. If not, stop and
+return all food cached here this turn.
+rolls ℙ(
+ ) 𝔼(
+ ) Δ𝔼(
+ )
+1 0.667 0.667 0.667
+2 0.444 0.889 0.333
+3 0.296 0.889 0
+ℙ(
+ ) probability that any food is
+gained if the die is rolled the
+given number of times
+𝔼(
+ ) expected number of food gained
+with if the die is rolled the given
+number of times
+Δ𝔼(
+ ) marginal number of food gained
+by the speciﬁed roll
+Willet (
+ )
+ *
+(See American Kestrel)
+Willie-Wagtail
+ *
+■ Draw 1 face-up
+ from the tray with a
+or
+ nest. You may reset or reﬁll
+the tray before doing so.
+ℙ(
+ )
+0 0.710
+1 0.809
+2 0.874
+3 0.917
+: number of cards in bird tray when
+power is activated
+Yellow-Eyed Penguin
+ *
+■
+ Draw 5
+ from the deck. You may
+play one of those birds for free; dis-
+card the rest. If it has
+ in its food
+cost, cache 2
+ from the supply on
+this bird.
+ℙ(
+ ) = 0.400
+Expected values and probabilities by
+habitats with available slots:
+𝔼(
+ ) ℙ(
+ )
+,
+ ,
+ 6.901 1
+,
+ 5.677 0.999
+,
+ 6.735 0.9999
+,
+ 6.570 0.999
+4.921 0.974
+4.701 0.963
+6.021 0.962
+SUPPLEMENTAL TABLES
+Common Wood Pigeon
+ *
+■ If any 2
+ in the birdfeeder show the same face, gain 1 of them.
+Core dice; nectar dice, standard mode
+ℙ(
+ )
+ℙ(
+ )
+ ,
+ ,(
+ )
+ ,
+ ,
+1 0.907 0.374 0.196
+2 0.167 0.0556 0.0278
+3 0.444 0.148 0.148
+4 0.722 0.259 0.259
+5 0.907 0.374 0.196
+Nectar dice, ﬂock mode
+ℙ(
+ )
+ℙ(
+ )
+ ,
+2 1 core + 1 nectar 0.111 0.0556 0.0278 0.0278 0 0
+3 2 core + 1 nectar 0.352 0.148 0.102 0.148 0.0278 0
+1 core + 2 nectar 0.352 0.148 0.102 0.148 0.0278 0.0556
+4 3 core + 1 nectar 0.630 0.259 0.204 0.259 0.0741 0
+2 core + 2 nectar 0.596 0.259 0.185 0.259 0.0548 0.0556
+5 3 core + 2 nectar 0.809 0.374 0.288 0.196 0.0998 0.0556
+Greater Spotted Eagle
+ *
+■
+ Draw any number of
+ from the tray with total wingspan less than 45cm and tuck them behind this bird. You may reﬁll
+the tray before doing so.
+ℙ(n
+ )
+𝔼(
+ ) 0 1 2 3
+0 0 1 - - -
+1 0.854 0.149 0.854 - -
+2 1.029 0.125 0.720 0.155 -
+3 1.035 0.125 0.718 0.154 1 in 368
+Masked Lapwing
+ core game dice: 𝔼(
+ ) = 3.531
+nectar dice: 𝔼(
+ ) = 4.399
+nectar ﬂock: 𝔼(
+ ) = 4.087
+□ Reset the birdfeeder, then, for each type of food in the birdfeeder, gain 1 of that type.
+ℙ(n
+ )
+n core nectar nectar ﬂock
+1 1 in 1,555 1 in 2,592 1 in 2,592
+2 0.0657 0.0158 0.0301
+3 0.413 0.116 0.219
+4 0.444 0.397 0.426
+5 0.0772 0.394 0.282
+6 - 0.0772 0.0424
+Northern Gannet
+ *
+■
+ Roll all dice not in birdfeeder. If any are a
+ , gain that many
+ from the supply and cache them on this bird.
+ℙ(n
+ )
+ℙ(
+ ) 𝔼(
+ ) 0 1 2 3 4
+0 0 0 1 - - - -
+1 0.167 0.167 0.833 0.167 - - -
+2 0.306 0.333 0.694 0.278 0.0278 - -
+3 0.421 0.500 0.579 0.347 0.0694 1 in 216 -
+4 0.518 0.667 0.482 0.386 0.116 0.0154 1 in 1,296
+: number of dice not in birdfeeder
+Philippine Eagle
+ ℙ(
+ ) = 0.355
+■
+ Roll all 5
+ . You may reroll any number of
+ , up to 2 times. If at least 3
+ are showing when you stop, draw 2 bonus
+cards and keep 1. Reset the birdfeeder.
+Gamelong probabilities
+ℙ(n
+ )
+round played 𝔼(n
+ ) 0 1 2 3 4
+1 1.419 0.173 0.381 0.314 0.115 0.0159
+2 1.065 0.269 0.443 0.244 0.0447 -
+3 0.710 0.416 0.458 0.126 - -
+4 0.355 0.645 0.355 - - -
+Western Screech-Owl
+ *
+■
+ Roll all
+ that are in the birdfeeder. Cache 1
+ and/or 1
+ on this bird, if available, then reset the birdfeeder.
+ℙ(n
+ )
+1 2 3 4 5
+0.333 0.556 0.704 0.802 0.868
+0.167 0.306 0.421 0.518 0.598
+and/or
+ 0.500 0.750 0.875 0.938 0.969
+and
+ 0.111 0.250 0.383 0.498
+𝔼(
+ +
+ ) 0.500 0.861 1.125 1.320 1.466
+Tufted Pufﬁn
+ *
+■
+ Roll all dice not in the birdfeeder 3 consecutive times. Each time, cache all
+ rolled on this bird.
+n
+n
+ 0 1 2 3 4
+0 1 0.579 0.335 0.194 0.112
+1 0.347 0.402 0.349 0.269
+2 0.0694 0.201 0.279 0.296
+3 1 in 216 0.0536 0.130 0.197
+4 1 in 124 0.0391 0.0888
+5 1 in 1,555 1 in 128 0.0284
+6 1 in 46,656 1 in 960 1 in 151
+7 1 in 11,197 1 in 880
+8 1 in 223,949 1 in 7,036
+9 1 in 10,077,696 1 in 79,156
+10 1 in 1,319,262
+11 1 in 36,279,706
+12 1 in 2,176,782,336
+𝔼(
+ ) 0 0.500 1.000 1.500 2.000
